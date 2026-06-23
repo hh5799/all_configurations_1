@@ -1,0 +1,1 @@
+/home/hha1/.local/share/omf/themes/wolf-theme/fish_prompt.fish

@@ -1,0 +1,22 @@
+# Chế độ chạy: hiển thị danh sách ứng dụng
+mode=drun
+
+# Vị trí: Chính giữa màn hình
+location=center
+
+# Hiển thị icon của ứng dụng
+show=drun
+allow_images=false
+image_size=24
+
+# Kích thước khung cửa sổ Wofi
+width=450
+height=400
+
+# Ẩn thanh cuộn (scrollbar) để tối giản diện tích
+always_parse_args=true
+show_all=false
+term=alacritty
+
+# Gợi ý text trong ô tìm kiếm
+prompt=Search Apps...

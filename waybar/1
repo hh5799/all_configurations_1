@@ -1,0 +1,77 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "margin-top": 8,     // Đẩy thanh bar xuống để tạo cảm giác trôi lơ lửng
+    "margin-left": 12,   // Cách mép trái
+    "margin-right": 12,  // Cách mép phải
+    "spacing": 10,       // Khoảng cách giữa các khối "viên thuốc"
+
+    "modules-left": ["custom/arch", "hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["hyprland/language", "bluetooth", "network", "pulseaudio", "battery"],
+
+    "custom/arch": {
+        "format": " 󰣇 ",
+        "on-click": "rofi -show drun",
+        "tooltip": false
+    },
+
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}",
+        "persistent-workspaces": {
+            "*": 5 
+        }
+    },
+
+    "clock": {
+        "format": "󱑂  {:%H:%M  •  %d/%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "hyprland/language": {
+        "format": "󰗊  {}",
+        "format-en": "EN",
+        "format-vi": "VI"
+    },
+
+    "bluetooth": {
+        "format": "󰂯  ON",
+        "format-disabled": "󰂲  OFF",
+        "format-connected": "󰂱  {num_connections}",
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "on-click": "blueman-manager"
+    },
+
+    "network": {
+        "format-wifi": "󰤨  {essid}",
+        "format-ethernet": "󰈀  ETH",
+        "format-disconnected": "󰤭  DIS",
+        "tooltip-format": "{ipaddr}"
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "󰝟  MUT",
+        "format-icons": {
+            "default": ["󰕿", "󰖀", "󰕾"]
+        },
+        "scroll-step": 5,
+        "on-click": "pavucontrol"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon}  {capacity}%",
+        "format-charging": "󱐋 {icon}  {capacity}%",
+        "format-plugged": "  {capacity}%",
+        "format-icons": ["󰁺", "󰁼", "󰁾", "󰂀", "󰁹"]
+    }
+}

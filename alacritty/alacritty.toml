@@ -1,0 +1,57 @@
+[window]
+padding = { x = 1, y = 1 }
+dynamic_title = true
+opacity = 1 # Makes it slightly transparent
+blur = true
+decorations = "None"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[font]
+# Replace "JetBrainsMono Nerd Font" with your installed Nerd Font
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+size = 12
+
+
+[selection]
+save_to_clipboard = true
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+
+#[colors.primary]
+### This defines the "background" of the terminal window itself
+#background = '#000000' # Change this to a very dark gray or black
+#foreground = '#d8dee9' # This is your text color
+
+
+
+#[colors.primary]
+#background = '#272822' # Classic Monokai dark gray/brown
+#foreground = '#f8f8f2' # Off-white
+
+[colors.normal]
+black =   '#272822'
+red =     '#f92672' # Monokai Pink
+green =   '#a6e22e' # Monokai Green
+yellow =  '#e6db74' # Monokai Yellow
+blue =    '#66d9ef' # Monokai Light Blue
+magenta = '#ae81ff' # Monokai Purple
+cyan =    '#a1efe4' # Monokai Cyan
+white =   '#f8f8f2'
+
+[colors.bright]
+black =   '#75715e' # Muted gray for comments/ignored text
+red =     '#f92672'
+green =   '#a6e22e'
+yellow =  '#e6db74'
+blue =    '#66d9ef'
+magenta = '#ae81ff'
+cyan =    '#a1efe4'
+white =   '#f9f8f5'
+
+[colors]
+draw_bold_text_with_bright_colors = true

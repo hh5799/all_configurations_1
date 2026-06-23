@@ -1,0 +1,97 @@
+/* Reset & Cài đặt Font */
+* {
+  font-family: "JetBrains Mono NF", monospace;
+  font-size: 13px;
+  font-weight: bold;
+  border: none;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+/* Biến toàn bộ thanh bar lớn thành trong suốt để các khối bên trong "trôi" lên */
+window#waybar {
+  background-color: transparent;
+}
+
+/* Định dạng chung cho tất cả các khối "viên thuốc" đen kịt */
+#custom-arch,
+#workspaces,
+#clock,
+#custom-fcitx5,
+#bluetooth,
+#network,
+#pulseaudio,
+#battery {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 0 14px;
+  border-radius: 6px; /* Bo góc nhẹ cho ra dáng ricing, bạn có thể xóa nếu thích vuông chằn chặn */
+}
+
+/* --- KHU VỰC BÊN TRÁI --- */
+#custom-arch {
+  font-size: 16px;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  color: #444444; /* Workspace trống màu xám tối */
+  background-color: transparent;
+}
+
+#workspaces button.active {
+  color: #ffffff; /* Chỉ workspace active mới sáng trắng */
+}
+
+/* --- KHU VỰC GIỮA --- */
+#clock {
+  font-size: 13px;
+}
+
+/* --- KHU VỰC BÊN PHẢI --- */
+#custom-fcitx5 {
+  color: #ffffff;
+  background-color: #000000;
+  padding: 0 14px;
+  border-radius: 6px;
+}
+
+#bluetooth {
+  color: #ffffff;
+}
+
+#network {
+  color: #ffffff;
+}
+
+#pulseaudio {
+  color: #ffffff;
+}
+
+#pulseaudio.muted {
+  color: #444444;
+}
+
+#battery {
+  color: #ffffff;
+}
+
+/* Hiệu ứng chớp nháy Trắng/Xám tối khi pin yếu để giữ nguyên tone màu */
+#battery.critical:not(.charging) {
+  animation-name: blink;
+  animation-duration: 0.8s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes blink {
+  to {
+    color: #444444;
+  }
+}
